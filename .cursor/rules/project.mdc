@@ -1,0 +1,32 @@
+---
+description: Stack, coding conventions, and Git rules for the FlyRank capstone
+alwaysApply: true
+---
+
+# FlyRank Capstone: Project Rules
+
+## Stack (planned; the app is not scaffolded yet)
+- React with Vite
+- TypeScript
+- Tailwind CSS
+- npm as package manager
+
+## Code conventions
+- Use functional components and hooks only. No class components.
+- Use TypeScript for all source files. Avoid `any`; type props, state, and API responses.
+- One component per file. Component files use PascalCase (`UserCard.tsx`). Custom hooks start with `use`.
+- Style with Tailwind utility classes. Do not use inline styles.
+- Keep components small and focused. Extract repeated logic into hooks.
+- Never hardcode secrets. Use `.env` for local values and keep `.env.example` in the repo.
+
+## Git conventions
+- Use Conventional Commits: `feat`, `fix`, `docs`, `chore`, `refactor`, `test`, `style`.
+- Format: `<type>: <short lowercase description>`, for example `feat: add login form`.
+- Make small, focused commits. One logical change per commit.
+
+## How the AI assistant should work
+- Explain what you changed in a short summary.
+- Explain new code line by line, because the developer is learning TypeScript.
+- Ask before adding a new dependency.
+- Do not modify files unrelated to the task.
+- Prefer simple, readable solutions over clever ones.
